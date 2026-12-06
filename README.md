@@ -1,4 +1,4 @@
-# ModiSetu
+<img width="1920" height="1080" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/750f3eb1-083e-4e9a-9de5-29658730253e" /># ModiSetu
 AI-powered Modi Script to Devanagari Converter using PyTorch &amp; Flask
 # ModiSetu 🖋️
 ### Modi Script to Devanagari Converter using AI
@@ -75,7 +75,12 @@ http://localhost:5000
 ```
 
 ## 📸 Screenshots
-(Add your project screenshots here)
+<img width="1920" height="1080" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/a010ebd2-365a-40d2-83f7-d4c28fce2e63" />
+
+<img width="1920" height="1080" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/ae0b0e1d-6c35-4064-a0df-0cb82a1b9102" />
+
+
+
 
 ## 🙋‍♀️ About Me
 **Dhanashree Baviskar** — Aspiring Data Analyst  
